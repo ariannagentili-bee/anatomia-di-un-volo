@@ -1,5 +1,5 @@
 window.DIARY_LINKS = {
-  "1": "https://www.canva.com/d/D5tgGvk7Qa9oNCG",
+  "1": "https://canva.link/hdnb4lidom5uto9",
   "2": "https://www.canva.com/d/Q-blPBzQt0qMVSr",
   "3": "https://www.canva.com/d/Hk0KpJkg1CO6mDK",
   "4": "https://www.canva.com/d/MlTH25LGfgaT5Mj",
